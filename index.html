@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Espace Mazarine Variation</title>
-<meta name="claude:search" content="Site vitrine d'une galerie à louer à Paris pour pop-up stores, vernissages et showrooms. On y découvre les photos du lieu, ses caractéristiques, ses usages et les coordonnées pour réserver une visite. Mise en page sobre de galerie d'art, murs blancs, typographie à empattements et accent bleu-vert.">
+<meta name="claude:search" content="Site vitrine d'une galerie à louer à Paris pour pop-up stores, vernissages et showrooms. On y découvre les photos du lieu, ses caractéristiques, ses usages et les coordonnées pour réserver une visite. Mise en page sobre de galerie d'art, murs blancs, couleurs gaies turquoise, jaune soleil et corail.">
 <meta name="description" content="Espace Mazarine Variation, 26 rue Mazarine, Paris 6e : galerie, pop-up store et showroom de 74 m² avec jardin intérieur, au cœur de Saint-Germain-des-Prés. Location à la journée ou à la semaine.">
 <meta property="og:title" content="Espace Mazarine Variation – Galerie, pop-up store et showroom à Saint-Germain-des-Prés">
 <meta property="og:description" content="74 m² en rez-de-chaussée, jardin intérieur de 17 m², au 26 rue Mazarine, Paris 6e. Location pour pop-up stores, vernissages, showrooms.">
@@ -12,35 +12,36 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
-/* VOICE: discreet, refined, like a Saint-Germain gallery's printed invitation card.
-   IDEA: the site behaves like a gallery catalogue: big photographs, white margins, short captions.
+/* VOICE: joyful, sunny, welcoming, still refined: an invitation to a vernissage.
+   IDEA: the site behaves like a colourful exhibition poster: big photographs, bold colour fields.
    PICTURE: the space's own photographs, full width at the top, then a sliding gallery.
-   COLOUR and TYPE: white walls, pale stone, ink; accent = the blue-green enamel of the rue Mazarine plaque. Cormorant Garamond + Jost.
+   COLOUR and TYPE: the turquoise of the painting in the gallery, sunny yellow, coral; warm white. Playfair Display + Jost.
    LAYOUT: full-bleed photo with the name, then alternating text and image bands, gallery, uses, contact, legal notice. */
 :root{color-scheme:light dark;
---bg:light-dark(#ffffff,#141413);--stone:light-dark(#f2eee8,#1d1c1a);--ink:light-dark(#1b1b19,#ecE8e1);
---mute:light-dark(#5e5a54,#a9a39a);--line:light-dark(#dcd6cc,#34322e);--acc:light-dark(#1f4f58,#8cc3c9)}
+--bg:light-dark(#fffaf2,#10201f);--stone:light-dark(#dff5f1,#16302e);--ink:light-dark(#14302e,#f4efe6);
+--mute:light-dark(#4a6461,#b5cbc7);--line:light-dark(#bfe3dc,#2b4b48);--acc:light-dark(#0f9a8f,#4fd8cb);
+--sun:#ffc83d;--coral:#ff6f5b;--turq:#12a89c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
 h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:.6em}
 h3{font-size:24px}
 p{margin:0 0 1em;max-width:66ch}
 .band{padding:clamp(56px,8vw,120px) max(6vw,20px)}
 .wrap{max-width:1200px;margin:0 auto}
 .stone{background:var(--stone)}
-.lead{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;font-weight:400}
+.lead{font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;font-weight:400}
 .small{font-size:14px;color:var(--mute)}
 /* navigation */
 nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
 padding:14px max(6vw,20px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;text-decoration:none;white-space:nowrap}
+nav .brand{font-family:"Playfair Display",Georgia,serif;font-size:21px;text-decoration:none;white-space:nowrap}
 nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0;font-size:15px}
 nav ul a{text-decoration:none;color:var(--mute);padding:8px 0;display:inline-block}
 nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
@@ -62,7 +63,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px}
 .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 clamp(40px,5vw,64px)}
 .figs div{padding:26px 18px 22px;border-left:1px solid var(--line)}
 .figs div:first-child{border-left:0;padding-left:0}
-.figs b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Cormorant Garamond",Georgia,serif;color:var(--acc);white-space:nowrap}
+.figs b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Playfair Display",Georgia,serif;color:var(--acc);white-space:nowrap}
 .figs span{font-size:15px;color:var(--mute)}
 .list{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(32px,5vw,72px)}
 .list li{break-inside:avoid;padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
@@ -80,7 +81,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 /* uses */
 .uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
-.uses li{list-style:none;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.25}
+.uses li{list-style:none;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.25}
 .uses{padding:0;margin:0 0 48px}
 /* location */
 .terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}
@@ -91,7 +92,7 @@ figcaption{font-size:14px;color:var(--mute);margin-top:10px}
 .contact h2{color:#fff}
 .contact p{color:rgba(255,255,255,.86)}
 .cta{display:grid;gap:14px}
-.cta a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(24px,3vw,34px);color:#fff;overflow-wrap:anywhere}
+.cta a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-family:"Playfair Display",Georgia,serif;font-size:clamp(24px,3vw,34px);color:#fff;overflow-wrap:anywhere}
 .cta a small{font:400 14px Jost,sans-serif;opacity:.75;white-space:nowrap}
 .cta a:hover{border-color:#fff}
 /* footer */
@@ -121,6 +122,41 @@ footer p{max-width:none;margin-bottom:.6em}
  .lb{padding:56px 8px}
  .lb .p,.lb .n{top:auto;bottom:44px}
 }
+
+/* joyful accents */
+nav .brand{color:var(--acc);font-weight:600}
+.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(10,60,56,.6))}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero .tag{display:inline-block;background:var(--sun);color:#14302e;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.hero .btn{display:inline-block;margin-top:24px;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:999px;box-shadow:0 6px 20px rgba(255,111,91,.4)}
+.hero .btn:hover{background:#ff5a43}
+h2{color:var(--acc)}
+.stone h2{color:var(--ink)}
+.figs{border:0;gap:14px}
+.figs div,.figs div:first-child{border:0;padding:24px 20px;border-radius:18px;background:var(--bg)}
+.figs div:nth-child(1){background:var(--turq)}.figs div:nth-child(2){background:var(--sun)}
+.figs div:nth-child(3){background:var(--coral)}.figs div:nth-child(4){background:#14302e}
+.figs div b,.figs div span{color:#fff}.figs div:nth-child(2) b,.figs div:nth-child(2) span{color:#14302e}
+.list li::before{width:10px;height:10px;border-radius:50%;top:22px;background:var(--coral)}
+.list li:nth-child(3n+2)::before{background:var(--sun)}.list li:nth-child(3n)::before{background:var(--turq)}
+.uses{border:0;gap:12px}
+.uses li{border:0;border-radius:16px;padding:22px;color:#14302e;font-size:21px}
+.uses li:nth-child(4n+1){background:#d4f3ee}.uses li:nth-child(4n+2){background:#ffefc2}
+.uses li:nth-child(4n+3){background:#ffdcd5}.uses li:nth-child(4n){background:#e2ecff}
+.terms>div{border-top:4px solid var(--sun);padding-top:16px}.terms>div:nth-child(2){border-color:var(--coral)}.terms>div:nth-child(3){border-color:var(--turq)}
+.terms h3{color:var(--ink)}
+.contact{background:linear-gradient(135deg,#12a89c,#0c8a80)}
+.cta a{background:rgba(255,255,255,.12);border:0;border-radius:16px;padding:18px 22px}
+.cta a:hover{background:var(--sun);color:#14302e}
+.cta a:first-child{background:var(--coral)}.cta a:first-child:hover{background:#ff5a43;color:#fff}
+.arrows button{background:var(--sun);border-color:var(--sun);color:#14302e}
+.track img{border-radius:14px}
+.split img{border-radius:20px;box-shadow:16px 16px 0 var(--sun)}
+.split.rev img{box-shadow:-16px 16px 0 var(--coral)}
+footer{background:#14302e;color:#b5cbc7;border:0}
+footer h3{color:#fff}
+@media(max-width:900px){.figs div:nth-child(n+3){border-top:0}.figs div:nth-child(3){padding-left:20px}}
+@media(max-width:700px){.uses{grid-template-columns:minmax(0,1fr)}.split img,.split.rev img{box-shadow:10px 10px 0 var(--sun)}}
 @media(prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -140,8 +176,10 @@ footer p{max-width:none;margin-bottom:.6em}
 <header class="hero" id="top">
  <img src="images/salle-exposition.jpg" alt="Salle d'exposition aux murs blancs, poutres apparentes et sol en pierre claire" fetchpriority="high">
  <div class="txt">
+  <span class="tag">26 rue Mazarine · Paris 6ᵉ</span>
   <h1>Espace Mazarine Variation</h1>
   <p>Galerie, pop-up store et showroom au 26 rue Mazarine, au cœur de Saint-Germain-des-Prés.</p>
+  <a class="btn" href="#contact">Organiser une visite</a>
  </div>
 </header>
 
