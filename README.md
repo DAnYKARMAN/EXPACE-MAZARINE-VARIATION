@@ -1,0 +1,9 @@
+# Espace Mazarine Variation
+
+Site vitrine de l'Espace Mazarine Variation, 26 rue Mazarine, Paris 6e.
+Galerie, pop-up store et showroom à Saint-Germain-des-Prés.
+
+- `index.html` : la page du site (textes, mise en page)
+- `images/` : les photos, allégées pour le web
+
+Le site est publié sur Netlify : chaque modification envoyée sur GitHub met le site à jour automatiquement.

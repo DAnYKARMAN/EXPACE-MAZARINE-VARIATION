@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace Mazarine Variation</title>
+<meta name="claude:search" content="Site vitrine d'une galerie à louer à Paris pour pop-up stores, vernissages et showrooms. On y découvre les photos du lieu, ses caractéristiques, ses usages et les coordonnées pour réserver une visite. Mise en page sobre de galerie d'art, murs blancs, typographie à empattements et accent bleu-vert.">
+<meta name="description" content="Espace Mazarine Variation, 26 rue Mazarine, Paris 6e : galerie, pop-up store et showroom de 74 m² avec jardin intérieur, au cœur de Saint-Germain-des-Prés. Location à la journée ou à la semaine.">
+<meta property="og:title" content="Espace Mazarine Variation – Galerie, pop-up store et showroom à Saint-Germain-des-Prés">
+<meta property="og:description" content="74 m² en rez-de-chaussée, jardin intérieur de 17 m², au 26 rue Mazarine, Paris 6e. Location pour pop-up stores, vernissages, showrooms.">
+<meta property="og:image" content="images/salle-exposition.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: discreet, refined, like a Saint-Germain gallery's printed invitation card.
+   IDEA: the site behaves like a gallery catalogue: big photographs, white margins, short captions.
+   PICTURE: the space's own photographs, full width at the top, then a sliding gallery.
+   COLOUR and TYPE: white walls, pale stone, ink; accent = the blue-green enamel of the rue Mazarine plaque. Cormorant Garamond + Jost.
+   LAYOUT: full-bleed photo with the name, then alternating text and image bands, gallery, uses, contact, legal notice. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141413);--stone:light-dark(#f2eee8,#1d1c1a);--ink:light-dark(#1b1b19,#ecE8e1);
+--mute:light-dark(#5e5a54,#a9a39a);--line:light-dark(#dcd6cc,#34322e);--acc:light-dark(#1f4f58,#8cc3c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:.6em}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+.band{padding:clamp(56px,8vw,120px) max(6vw,20px)}
+.wrap{max-width:1200px;margin:0 auto}
+.stone{background:var(--stone)}
+.lead{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;font-weight:400}
+.small{font-size:14px;color:var(--mute)}
+/* navigation */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+padding:14px max(6vw,20px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:21px;text-decoration:none;white-space:nowrap}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);padding:8px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+/* hero */
+.hero{position:relative;height:min(92vh,860px);min-height:520px;margin-top:0;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:settle 2.4s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))}
+.hero .txt{position:absolute;z-index:1;left:max(6vw,20px);right:max(6vw,20px);bottom:clamp(36px,7vw,84px)}
+.hero h1{font-size:clamp(46px,8vw,104px);line-height:1}
+.hero p{font-size:clamp(17px,1.6vw,20px);margin:.8em 0 0;max-width:40ch}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+/* intro */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.split.rev{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.split figure{margin:0}
+.split img{width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 clamp(40px,5vw,64px)}
+.figs div{padding:26px 18px 22px;border-left:1px solid var(--line)}
+.figs div:first-child{border-left:0;padding-left:0}
+.figs b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Cormorant Garamond",Georgia,serif;color:var(--acc);white-space:nowrap}
+.figs span{font-size:15px;color:var(--mute)}
+.list{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(32px,5vw,72px)}
+.list li{break-inside:avoid;padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:26px;width:12px;height:1px;background:var(--acc)}
+/* gallery */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.gal-head h2{margin:0}
+.arrows{display:flex;gap:10px}
+.arrows button,.lb button{width:48px;height:48px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;border-radius:50%}
+.arrows button:hover,.arrows button:focus-visible{border-color:var(--ink)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(6vw,20px) 18px;scrollbar-width:thin}
+.track button{flex:0 0 auto;scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;color:inherit;text-align:left;font:inherit}
+.track img{height:clamp(300px,52vh,520px);width:auto;max-width:none}
+.track span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* uses */
+.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.uses li{list-style:none;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;line-height:1.25}
+.uses{padding:0;margin:0 0 48px}
+/* location */
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}
+.terms h3{margin-bottom:.4em;color:var(--acc)}
+/* contact */
+.contact{background:var(--acc);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.86)}
+.cta{display:grid;gap:14px}
+.cta a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(24px,3vw,34px);color:#fff;overflow-wrap:anywhere}
+.cta a small{font:400 14px Jost,sans-serif;opacity:.75;white-space:nowrap}
+.cta a:hover{border-color:#fff}
+/* footer */
+footer{padding:48px max(6vw,20px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+footer h3{font-size:22px;color:var(--ink);margin-bottom:12px}
+footer p{max-width:none;margin-bottom:.6em}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,15,14,.94);display:none;align-items:center;justify-content:center;padding:56px 64px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.lb .x{top:16px;right:16px}.lb .p{left:12px;top:50%;margin-top:-24px}.lb .n{right:12px;top:50%;margin-top:-24px}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0;max-width:none}
+@media(max-width:900px){
+ .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .figs div:nth-child(3){border-left:0;padding-left:0}
+ .figs div:nth-child(n+3){border-top:1px solid var(--line)}
+ .uses{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .terms{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+ nav ul{display:none}
+ .split,.split.rev,.contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .split.rev figure{order:-1}
+ .list{columns:1}
+ .lb{padding:56px 8px}
+ .lb .p,.lb .n{top:auto;bottom:44px}
+}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigation principale">
+ <a class="brand" href="#top">Espace Mazarine Variation</a>
+ <ul>
+  <li><a href="#lieu">Le lieu</a></li>
+  <li><a href="#espace">L'espace</a></li>
+  <li><a href="#galerie">Galerie</a></li>
+  <li><a href="#usages">Usages</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul>
+</nav>
+
+<header class="hero" id="top">
+ <img src="images/salle-exposition.jpg" alt="Salle d'exposition aux murs blancs, poutres apparentes et sol en pierre claire" fetchpriority="high">
+ <div class="txt">
+  <h1>Espace Mazarine Variation</h1>
+  <p>Galerie, pop-up store et showroom au 26 rue Mazarine, au cœur de Saint-Germain-des-Prés.</p>
+ </div>
+</header>
+
+<main>
+<section class="band" id="lieu">
+ <div class="wrap split">
+  <div>
+   <h2>Un lieu de caractère sur la Rive gauche</h2>
+   <p class="lead">Situé au 26 rue Mazarine, au cœur de Saint-Germain-des-Prés, dans le 6ᵉ arrondissement de Paris, l'Espace Mazarine Variation offre un cadre élégant et authentique pour vos événements commerciaux, artistiques et culturels.</p>
+   <p>À quelques pas de l'Institut de France, des Beaux-Arts de Paris et de la rue de Seine, cet espace bénéficie d'un environnement prestigieux, réputé pour ses galeries d'art, ses antiquaires, ses créateurs et ses boutiques haut de gamme.</p>
+   <p>Le lieu associe le charme de l'architecture parisienne à une esthétique contemporaine et épurée : murs blancs, poutres apparentes, sol en pierre claire et éclairage directionnel permettant de mettre en valeur les œuvres, les collections et les produits exposés.</p>
+  </div>
+  <figure>
+   <img src="images/facade-enseigne.jpg" alt="La rue Mazarine, l'enseigne Mazarine Variations et la coupole de l'Institut de France" loading="lazy">
+   <figcaption>La rue Mazarine et la coupole de l'Institut de France.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band stone" id="espace">
+ <div class="wrap">
+  <h2>Les caractéristiques de l'espace</h2>
+  <div class="figs">
+   <div><b>74 m²</b><span>en rez-de-chaussée</span></div>
+   <div><b>3</b><span>espaces communicants et modulables</span></div>
+   <div><b>17 m²</b><span>de jardin intérieur privatif</span></div>
+   <div><b>48 m²</b><span>de sous-sol voûté</span></div>
+  </div>
+  <ul class="list">
+   <li>Environ 74 m² en rez-de-chaussée.</li>
+   <li>Trois espaces principaux communicants et modulables.</li>
+   <li>Accès direct depuis la rue.</li>
+   <li>Jardin intérieur privatif et végétalisé de 17 m².</li>
+   <li>Grandes surfaces vitrées donnant sur le jardin.</li>
+   <li>Éclairage sur rails avec spots orientables.</li>
+   <li>Espace intimiste avec cheminée ancienne.</li>
+   <li>Cuisine et sanitaires.</li>
+   <li>Sous-sol voûté d'environ 48 m² pouvant servir de réserve et d'espace de stockage, selon les besoins.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="galerie" style="padding-inline:0">
+ <div class="wrap gal-head" style="padding-inline:max(6vw,20px);max-width:calc(1200px + 12vw)">
+  <h2>Galerie</h2>
+  <div class="arrows">
+   <button type="button" id="prev" aria-label="Photo précédente">&#8592;</button>
+   <button type="button" id="next" aria-label="Photo suivante">&#8594;</button>
+  </div>
+ </div>
+ <div class="track" id="track" tabindex="0" aria-label="Photos de l'espace"></div>
+</section>
+
+<section class="band stone" id="jardin">
+ <div class="wrap split rev">
+  <figure>
+   <img src="images/jardin-interieur.jpg" alt="Jardin intérieur végétalisé avec treillis vert, table et chaises" loading="lazy">
+   <figcaption>Le jardin intérieur privatif de 17 m².</figcaption>
+  </figure>
+  <div>
+   <h2>Un havre de tranquillité</h2>
+   <p class="lead">Véritable havre de tranquillité au cœur de la Rive gauche, le jardin intérieur apporte une dimension supplémentaire au lieu et contribue à créer une atmosphère intimiste et exclusive.</p>
+   <p>Ses grandes surfaces vitrées baignent les salles de lumière naturelle, tandis que l'espace avec cheminée ancienne offre un cadre plus confidentiel pour recevoir.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="usages">
+ <div class="wrap">
+  <h2>Un lieu particulièrement adapté à</h2>
+  <ul class="uses">
+   <li>Pop-up stores et boutiques éphémères</li>
+   <li>Expositions temporaires et vernissages</li>
+   <li>Showrooms de mode, de bijoux et de design</li>
+   <li>Présentations de nouvelles collections</li>
+   <li>Lancements de produits</li>
+   <li>Événements pendant la Paris Fashion Week</li>
+   <li>Ventes privées et présentations à la presse</li>
+   <li>Séances photo et tournages</li>
+  </ul>
+  <p class="lead">Un lieu de caractère, à la fois discret et raffiné, destiné aux marques, créateurs, artistes et professionnels souhaitant présenter leur univers dans l'un des quartiers les plus emblématiques de Paris.</p>
+  <div class="terms">
+   <div><h3>Privatisation</h3><p>L'espace peut être privatisé à la journée, pour plusieurs jours ou plusieurs semaines.</p></div>
+   <div><h3>Installation</h3><p>Les périodes de préparation, d'installation et de démontage peuvent être intégrées à la location selon les besoins de chaque projet.</p></div>
+   <div><h3>Tarifs et visites</h3><p>Tarifs sur demande, selon la nature et la durée de l'événement. Visite sur rendez-vous.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Organiser une visite</h2>
+   <p>Pour connaître les disponibilités, recevoir une proposition tarifaire ou visiter le lieu, contactez-nous.</p>
+   <p>Espace Mazarine Variation<br>26 rue Mazarine, 75006 Paris</p>
+  </div>
+  <div class="cta">
+   <a href="tel:+33689735229">06 89 73 52 29 <small>Appeler</small></a>
+   <a href="mailto:dnb@sogedicom.com?subject=Espace%20Mazarine%20Variation%20%E2%80%93%20demande%20de%20visite">dnb@sogedicom.com <small>Écrire</small></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="mentions">
+ <div class="wrap">
+  <div>
+   <h3>Espace Mazarine Variation</h3>
+   <p>26 rue Mazarine, 75006 Paris</p>
+   <p>Saint-Germain-des-Prés</p>
+  </div>
+  <div>
+   <h3>Mentions légales</h3>
+   <p><strong>Éditeur du site :</strong> SV Interactive, 231 rue Saint-Honoré, 75001 Paris. SIREN 395 358 484.</p>
+   <p><strong>Contact :</strong> 06 89 73 52 29, dnb@sogedicom.com</p>
+   <p><strong>Hébergement :</strong> Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
+   <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée personnelle et n'utilise pas de cookies.</p>
+   <p>Photographies : tous droits réservés. © <span id="yr">2026</span> SV Interactive.</p>
+  </div>
+ </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo agrandie">
+ <img id="lbimg" alt="">
+ <button type="button" class="x" id="lbx" aria-label="Fermer">&#10005;</button>
+ <button type="button" class="p" id="lbp" aria-label="Photo précédente">&#8592;</button>
+ <button type="button" class="n" id="lbn" aria-label="Photo suivante">&#8594;</button>
+ <p id="lbcap"></p>
+</div>
+
+<script>
+{
+const photos=[
+ ["salle-exposition","La salle d'exposition, murs blancs et poutres apparentes"],
+ ["galerie-couloir","L'enfilade des espaces et l'éclairage sur rails"],
+ ["salon-cheminee","L'espace intimiste avec cheminée ancienne"],
+ ["jardin-verriere","Les grandes surfaces vitrées sur le jardin"],
+ ["jardin-interieur","Le jardin intérieur privatif et végétalisé"],
+ ["facade-enseigne","L'entrée, directement sur la rue Mazarine"],
+ ["rue-mazarine-institut","La rue Mazarine et l'Institut de France"],
+ ["plaque-rue-mazarine","Rue Mazarine, Paris 6ᵉ"]
+];
+const track=document.getElementById('track');
+track.innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}"><img src="images/${p[0]}-s.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('');
+const items=[...track.children];
+const step=d=>{const w=items[0].getBoundingClientRect().width+18;track.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+const lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap');
+let cur=0,last=null;
+const show=i=>{cur=(i+photos.length)%photos.length;img.src=`images/${photos[cur][0]}.jpg`;img.alt=photos[cur][1];cap.textContent=photos[cur][1]};
+const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');document.getElementById('lbx').focus()};
+const close=()=>{lb.classList.remove('on');if(last)last.focus()};
+items.forEach(b=>b.onclick=()=>open(+b.dataset.i));
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>show(cur-1);
+document.getElementById('lbn').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
