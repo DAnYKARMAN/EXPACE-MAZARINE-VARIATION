@@ -157,6 +157,11 @@ footer{background:#14302e;color:#b5cbc7;border:0}
 footer h3{color:#fff}
 @media(max-width:900px){.figs div:nth-child(n+3){border-top:0}.figs div:nth-child(3){padding-left:20px}}
 @media(max-width:700px){.uses{grid-template-columns:minmax(0,1fr)}.split img,.split.rev img{box-shadow:10px 10px 0 var(--sun)}}
+.planbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.split img.planimg{object-fit:contain;background:#fff;box-shadow:16px 16px 0 var(--turq)}
+.heights b{font-weight:500;color:var(--acc)}
+.mcontact{display:none}
+@media(max-width:700px){nav .mcontact{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px}}
 @media(prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -168,9 +173,11 @@ footer h3{color:#fff}
   <li><a href="#lieu">Le lieu</a></li>
   <li><a href="#espace">L'espace</a></li>
   <li><a href="#galerie">Galerie</a></li>
+  <li><a href="#plan">Plan</a></li>
   <li><a href="#usages">Usages</a></li>
-  <li><a href="#contact">Contact</a></li>
+  <li><a href="contact.html">Contact</a></li>
  </ul>
+ <a class="mcontact" href="contact.html">Contact</a>
 </nav>
 
 <header class="hero" id="top">
@@ -179,7 +186,7 @@ footer h3{color:#fff}
   <span class="tag">26 rue Mazarine · Paris 6ᵉ</span>
   <h1>Espace Mazarine Variation</h1>
   <p>Galerie, pop-up store et showroom au 26 rue Mazarine, au cœur de Saint-Germain-des-Prés.</p>
-  <a class="btn" href="#contact">Organiser une visite</a>
+  <a class="btn" href="contact.html">Organiser une visite</a>
  </div>
 </header>
 
@@ -233,6 +240,39 @@ footer h3{color:#fff}
  <div class="track" id="track" tabindex="0" aria-label="Photos de l'espace"></div>
 </section>
 
+<section class="band stone" id="plan">
+ <div class="wrap split">
+  <div>
+   <h2>Plan et hauteurs sous plafond</h2>
+   <p class="lead">Un rez-de-chaussée en enfilade, de la rue Mazarine jusqu'au bureau du fond, organisé autour du patio.</p>
+   <ul class="list heights" style="columns:1">
+    <li><b>3,70 m</b> sous plafond dans la salle côté rue.</li>
+    <li><b>2,58 m</b> dans la grande salle d'exposition.</li>
+    <li><b>2,05 m</b> dans le bureau, au fond, côté jardin.</li>
+    <li>Un escalier en pierre mène au <b>sous-sol voûté</b> d'environ 48 m².</li>
+   </ul>
+  </div>
+  <figure>
+   <button type="button" class="planbtn" data-photo="plan" aria-label="Agrandir le plan"><img class="planimg" src="images/plan.jpg" alt="Plan du rez-de-chaussée avec les cotes et les hauteurs sous plafond" loading="lazy"></button>
+   <figcaption>Plan du rez-de-chaussée. Cliquez pour agrandir.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="soussol">
+ <div class="wrap split rev">
+  <figure>
+   <img src="images/cave-voutee.jpg" alt="Cave voûtée en pierre avec pilier central" loading="lazy">
+   <figcaption>Le sous-sol voûté d'environ 48 m².</figcaption>
+  </figure>
+  <div>
+   <h2>Un sous-sol voûté</h2>
+   <p class="lead">Sous la galerie, une cave voûtée aux murs de pierre, accessible par un escalier ancien.</p>
+   <p>Elle peut servir de réserve et d'espace de stockage pendant votre événement, selon les besoins.</p>
+  </div>
+ </div>
+</section>
+
 <section class="band stone" id="jardin">
  <div class="wrap split rev">
   <figure>
@@ -279,6 +319,7 @@ footer h3{color:#fff}
   <div class="cta">
    <a href="tel:+33689735229">06 89 73 52 29 <small>Appeler</small></a>
    <a href="mailto:dnb@sogedicom.com?subject=Espace%20Mazarine%20Variation%20%E2%80%93%20demande%20de%20visite">dnb@sogedicom.com <small>Écrire</small></a>
+   <a href="https://wa.me/33689735229?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20l%27Espace%20Mazarine%20Variation." target="_blank" rel="noopener">WhatsApp <small>Envoyer un message</small></a>
   </div>
  </div>
 </section>
@@ -294,7 +335,7 @@ footer h3{color:#fff}
   <div>
    <h3>Mentions légales</h3>
    <p><strong>Éditeur du site :</strong> SV Interactive, 231 rue Saint-Honoré, 75001 Paris. SIREN 395 358 484.</p>
-   <p><strong>Contact :</strong> 06 89 73 52 29, dnb@sogedicom.com</p>
+   <p><strong>Contact :</strong> 06 89 73 52 29 (téléphone et WhatsApp), dnb@sogedicom.com · <a href="contact.html">page contact</a></p>
    <p><strong>Hébergement :</strong> Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis.</p>
    <p><strong>Données personnelles :</strong> ce site ne collecte aucune donnée personnelle et n'utilise pas de cookies.</p>
    <p>Photographies : tous droits réservés. © <span id="yr">2026</span> SV Interactive.</p>
@@ -313,14 +354,17 @@ footer h3{color:#fff}
 <script>
 {
 const photos=[
- ["salle-exposition","La salle d'exposition, murs blancs et poutres apparentes"],
- ["galerie-couloir","L'enfilade des espaces et l'éclairage sur rails"],
- ["salon-cheminee","L'espace intimiste avec cheminée ancienne"],
- ["jardin-verriere","Les grandes surfaces vitrées sur le jardin"],
+ ["plaque-rue-mazarine","Rue Mazarine, Paris 6ᵉ"],
+ ["salle-exposition","Perspective d'entrée : deux espaces réunis, poutres apparentes"],
+ ["galerie-couloir","La jonction vers le bureau, le long du jardin"],
+ ["salon-cheminee","Le bureau avec cheminée ancienne"],
  ["jardin-interieur","Le jardin intérieur privatif et végétalisé"],
+ ["jardin-verriere","Les grandes surfaces vitrées sur le jardin"],
+ ["escalier-pierre","L'escalier en pierre vers le sous-sol"],
+ ["cave-voutee","Le sous-sol voûté d'environ 48 m²"],
+ ["plan","Plan avec hauteurs sous plafond"],
  ["facade-enseigne","L'entrée, directement sur la rue Mazarine"],
- ["rue-mazarine-institut","La rue Mazarine et l'Institut de France"],
- ["plaque-rue-mazarine","Rue Mazarine, Paris 6ᵉ"]
+ ["rue-mazarine-institut","La rue Mazarine et l'Institut de France"]
 ];
 const track=document.getElementById('track');
 track.innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}"><img src="images/${p[0]}-s.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('');
@@ -335,6 +379,7 @@ const show=i=>{cur=(i+photos.length)%photos.length;img.src=`images/${photos[cur]
 const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');document.getElementById('lbx').focus()};
 const close=()=>{lb.classList.remove('on');if(last)last.focus()};
 items.forEach(b=>b.onclick=()=>open(+b.dataset.i));
+document.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>open(photos.findIndex(p=>p[0]===b.dataset.photo)));
 document.getElementById('lbx').onclick=close;
 document.getElementById('lbp').onclick=()=>show(cur-1);
 document.getElementById('lbn').onclick=()=>show(cur+1);
