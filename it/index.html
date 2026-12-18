@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Espace Mazarine Variation</title>
+<meta name="claude:search" content="Sito vetrina di una galleria in affitto a Parigi per pop-up store, vernissage e showroom: foto, caratteristiche, utilizzi e contatti per prenotare una visita.">
+<meta name="description" content="Espace Mazarine Variation, 26 rue Mazarine, Parigi, 6° arrondissement: galleria, pop-up store e showroom di 74 m² con giardino interno, nel cuore di Saint-Germain-des-Prés. Affitto a giornata o a settimana.">
+<meta property="og:title" content="Espace Mazarine Variation – Galleria, pop-up store e showroom a Saint-Germain-des-Prés">
+<meta property="og:description" content="74 m² al piano terra e giardino interno di 17 m² al 26 di rue Mazarine, Parigi, 6° arrondissement. In affitto per pop-up store, vernissage e showroom.">
+<meta property="og:image" content="../images/salle-exposition.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: joyful, sunny, welcoming, still refined: an invitation to a vernissage.
+   IDEA: the site behaves like a colourful exhibition poster: big photographs, bold colour fields.
+   PICTURE: the space's own photographs, full width at the top, then a sliding gallery.
+   COLOUR and TYPE: the turquoise of the painting in the gallery, sunny yellow, coral; warm white. Playfair Display + Jost.
+   LAYOUT: full-bleed photo with the name, then alternating text and image bands, gallery, uses, contact, legal notice. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fffaf2,#10201f);--stone:light-dark(#dff5f1,#16302e);--ink:light-dark(#14302e,#f4efe6);
+--mute:light-dark(#4a6461,#b5cbc7);--line:light-dark(#bfe3dc,#2b4b48);--acc:light-dark(#0f9a8f,#4fd8cb);
+--sun:#ffc83d;--coral:#ff6f5b;--turq:#12a89c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:.6em}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+.band{padding:clamp(56px,8vw,120px) max(6vw,20px)}
+.wrap{max-width:1200px;margin:0 auto}
+.stone{background:var(--stone)}
+.lead{font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;font-weight:400}
+.small{font-size:14px;color:var(--mute)}
+/* navigation */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+padding:14px max(6vw,20px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:"Playfair Display",Georgia,serif;font-size:21px;text-decoration:none;white-space:nowrap}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);padding:8px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+/* hero */
+.hero{position:relative;height:min(92vh,860px);min-height:520px;margin-top:0;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:settle 2.4s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))}
+.hero .txt{position:absolute;z-index:1;left:max(6vw,20px);right:max(6vw,20px);bottom:clamp(36px,7vw,84px)}
+.hero h1{font-size:clamp(46px,8vw,104px);line-height:1}
+.hero p{font-size:clamp(17px,1.6vw,20px);margin:.8em 0 0;max-width:40ch}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+/* intro */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.split.rev{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.split figure{margin:0}
+.split img{width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 clamp(40px,5vw,64px)}
+.figs div{padding:26px 18px 22px;border-left:1px solid var(--line)}
+.figs div:first-child{border-left:0;padding-left:0}
+.figs b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Playfair Display",Georgia,serif;color:var(--acc);white-space:nowrap}
+.figs span{font-size:15px;color:var(--mute)}
+.list{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(32px,5vw,72px)}
+.list li{break-inside:avoid;padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:26px;width:12px;height:1px;background:var(--acc)}
+/* gallery */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.gal-head h2{margin:0}
+.arrows{display:flex;gap:10px}
+.arrows button,.lb button{width:48px;height:48px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;border-radius:50%}
+.arrows button:hover,.arrows button:focus-visible{border-color:var(--ink)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(6vw,20px) 18px;scrollbar-width:thin}
+.track button{flex:0 0 auto;scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;color:inherit;text-align:left;font:inherit}
+.track img{height:clamp(300px,52vh,520px);width:auto;max-width:none}
+.track span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* uses */
+.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.uses li{list-style:none;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.25}
+.uses{padding:0;margin:0 0 48px}
+/* location */
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}
+.terms h3{margin-bottom:.4em;color:var(--acc)}
+/* contact */
+.contact{background:var(--acc);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.86)}
+.cta{display:grid;gap:14px}
+.cta a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-family:"Playfair Display",Georgia,serif;font-size:clamp(24px,3vw,34px);color:#fff;overflow-wrap:anywhere}
+.cta a small{font:400 14px Jost,sans-serif;opacity:.75;white-space:nowrap}
+.cta a:hover{border-color:#fff}
+/* footer */
+footer{padding:48px max(6vw,20px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+footer h3{font-size:22px;color:var(--ink);margin-bottom:12px}
+footer p{max-width:none;margin-bottom:.6em}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,15,14,.94);display:none;align-items:center;justify-content:center;padding:56px 64px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.lb .x{top:16px;right:16px}.lb .p{left:12px;top:50%;margin-top:-24px}.lb .n{right:12px;top:50%;margin-top:-24px}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0;max-width:none}
+@media(max-width:900px){
+ .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .figs div:nth-child(3){border-left:0;padding-left:0}
+ .figs div:nth-child(n+3){border-top:1px solid var(--line)}
+ .uses{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .terms{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+ nav ul{display:none}
+ .split,.split.rev,.contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .split.rev figure{order:-1}
+ .list{columns:1}
+ .lb{padding:56px 8px}
+ .lb .p,.lb .n{top:auto;bottom:44px}
+}
+
+/* joyful accents */
+nav .brand{color:var(--acc);font-weight:600}
+.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(10,60,56,.6))}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero .tag{display:inline-block;background:var(--sun);color:#14302e;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.hero .btn{display:inline-block;margin-top:24px;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:999px;box-shadow:0 6px 20px rgba(255,111,91,.4)}
+.hero .btn:hover{background:#ff5a43}
+h2{color:var(--acc)}
+.stone h2{color:var(--ink)}
+.figs{border:0;gap:14px}
+.figs div,.figs div:first-child{border:0;padding:24px 20px;border-radius:18px;background:var(--bg)}
+.figs div:nth-child(1){background:var(--turq)}.figs div:nth-child(2){background:var(--sun)}
+.figs div:nth-child(3){background:var(--coral)}.figs div:nth-child(4){background:#14302e}
+.figs div b,.figs div span{color:#fff}.figs div:nth-child(2) b,.figs div:nth-child(2) span{color:#14302e}
+.list li::before{width:10px;height:10px;border-radius:50%;top:22px;background:var(--coral)}
+.list li:nth-child(3n+2)::before{background:var(--sun)}.list li:nth-child(3n)::before{background:var(--turq)}
+.uses{border:0;gap:12px}
+.uses li{border:0;border-radius:16px;padding:22px;color:#14302e;font-size:21px}
+.uses li:nth-child(4n+1){background:#d4f3ee}.uses li:nth-child(4n+2){background:#ffefc2}
+.uses li:nth-child(4n+3){background:#ffdcd5}.uses li:nth-child(4n){background:#e2ecff}
+.terms>div{border-top:4px solid var(--sun);padding-top:16px}.terms>div:nth-child(2){border-color:var(--coral)}.terms>div:nth-child(3){border-color:var(--turq)}
+.terms h3{color:var(--ink)}
+.contact{background:linear-gradient(135deg,#12a89c,#0c8a80)}
+.cta a{background:rgba(255,255,255,.12);border:0;border-radius:16px;padding:18px 22px}
+.cta a:hover{background:var(--sun);color:#14302e}
+.cta a:first-child{background:var(--coral)}.cta a:first-child:hover{background:#ff5a43;color:#fff}
+.arrows button{background:var(--sun);border-color:var(--sun);color:#14302e}
+.track img{border-radius:14px}
+.split img{border-radius:20px;box-shadow:16px 16px 0 var(--sun)}
+.split.rev img{box-shadow:-16px 16px 0 var(--coral)}
+footer{background:#14302e;color:#b5cbc7;border:0}
+footer h3{color:#fff}
+@media(max-width:900px){.figs div:nth-child(n+3){border-top:0}.figs div:nth-child(3){padding-left:20px}}
+@media(max-width:700px){.uses{grid-template-columns:minmax(0,1fr)}.split img,.split.rev img{box-shadow:10px 10px 0 var(--sun)}}
+.planbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.split img.planimg{object-fit:contain;background:#fff;box-shadow:16px 16px 0 var(--turq)}
+.heights b{font-weight:500;color:var(--acc)}
+.mcontact{display:none}
+@media(max-width:700px){nav .mcontact{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px}}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}}
+/* choix de la langue */
+.langs{display:flex;gap:2px;font-size:14px;white-space:nowrap}
+.langs a{text-decoration:none;color:var(--mute);padding:6px 9px;border-radius:999px}
+.langs a:hover,.langs a:focus-visible{color:var(--ink)}
+.langs a[aria-current]{background:var(--sun);color:#14302e;font-weight:500}
+@media(max-width:1180px) and (min-width:701px){nav{flex-wrap:wrap;gap:0 16px;padding-block:10px}nav ul{order:3;width:100%}html{scroll-padding-top:104px}}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:6px 12px;padding-block:10px}.langs{order:3;width:100%;margin-left:-9px}.langs a{padding:7px 13px}html{scroll-padding-top:104px}}
+@media(max-width:400px){nav{column-gap:8px}nav .brand{font-size:17px}nav .mcontact{padding:7px 12px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navigazione principale">
+ <a class="brand" href="#top">Espace Mazarine Variation</a>
+ <ul>
+  <li><a href="#lieu">Il luogo</a></li>
+  <li><a href="#espace">Lo spazio</a></li>
+  <li><a href="#galerie">Galleria</a></li>
+  <li><a href="#plan">Pianta</a></li>
+  <li><a href="#usages">Utilizzi</a></li>
+  <li><a href="contact.html">Contatti</a></li>
+ </ul>
+ <div class="langs" role="group" aria-label="Scegli la lingua">
+  <a href="../index.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a>
+  <a href="../en/index.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a href="../es/index.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a>
+  <a href="index.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano" aria-current="true">IT</a>
+ </div>
+ <a class="mcontact" href="contact.html">Contatti</a>
+</nav>
+
+<header class="hero" id="top">
+ <img src="../images/salle-exposition.jpg" alt="Sala espositiva con pareti bianche, travi a vista e pavimento in pietra chiara" fetchpriority="high">
+ <div class="txt">
+  <span class="tag">26 rue Mazarine · Parigi, 6° arr.</span>
+  <h1>Espace Mazarine Variation</h1>
+  <p>Galleria, pop-up store e showroom al 26 di rue Mazarine, nel cuore di Saint-Germain-des-Prés.</p>
+  <a class="btn" href="contact.html">Prenota una visita</a>
+ </div>
+</header>
+
+<main>
+<section class="band" id="lieu">
+ <div class="wrap split">
+  <div>
+   <h2>Un luogo di carattere sulla Rive Gauche</h2>
+   <p class="lead">Al 26 di rue Mazarine, nel cuore di Saint-Germain-des-Prés, nel 6° arrondissement di Parigi, Espace Mazarine Variation offre una cornice elegante e autentica per i vostri eventi commerciali, artistici e culturali.</p>
+   <p>A pochi passi dall'Institut de France, dai Beaux-Arts de Paris e da rue de Seine, lo spazio gode di un contesto prestigioso, rinomato per le gallerie d'arte, gli antiquari, i creatori e le boutique di alta gamma.</p>
+   <p>Il luogo unisce il fascino dell'architettura parigina a un'estetica contemporanea ed essenziale: pareti bianche, travi a vista, pavimento in pietra chiara e illuminazione direzionale che valorizza le opere, le collezioni e i prodotti esposti.</p>
+  </div>
+  <figure>
+   <img src="../images/facade-enseigne.jpg" alt="Rue Mazarine, l'insegna Mazarine Variations e la cupola dell'Institut de France" loading="lazy">
+   <figcaption>Rue Mazarine e la cupola dell'Institut de France.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band stone" id="espace">
+ <div class="wrap">
+  <h2>Le caratteristiche dello spazio</h2>
+  <div class="figs">
+   <div><b>74 m²</b><span>al piano terra</span></div>
+   <div><b>3</b><span>ambienti comunicanti e modulabili</span></div>
+   <div><b>17 m²</b><span>di giardino interno privato</span></div>
+   <div><b>48 m²</b><span>di seminterrato a volta</span></div>
+  </div>
+  <ul class="list">
+   <li>Circa 74 m² al piano terra.</li>
+   <li>Tre ambienti principali comunicanti e modulabili.</li>
+   <li>Accesso diretto dalla strada.</li>
+   <li>Giardino interno privato e verdeggiante di 17 m².</li>
+   <li>Ampie vetrate affacciate sul giardino.</li>
+   <li>Illuminazione su binari con faretti orientabili.</li>
+   <li>Ambiente intimo con camino d'epoca.</li>
+   <li>Cucina e servizi igienici.</li>
+   <li>Seminterrato a volta di circa 48 m², utilizzabile come magazzino e deposito secondo le esigenze.</li>
+  </ul>
+ </div>
+</section>
+
+<section class="band" id="galerie" style="padding-inline:0">
+ <div class="wrap gal-head" style="padding-inline:max(6vw,20px);max-width:calc(1200px + 12vw)">
+  <h2>Galleria</h2>
+  <div class="arrows">
+   <button type="button" id="prev" aria-label="Foto precedente">&#8592;</button>
+   <button type="button" id="next" aria-label="Foto successiva">&#8594;</button>
+  </div>
+ </div>
+ <div class="track" id="track" tabindex="0" aria-label="Foto dello spazio"></div>
+</section>
+
+<section class="band stone" id="plan">
+ <div class="wrap split">
+  <div>
+   <h2>Pianta e altezze dei soffitti</h2>
+   <p class="lead">Un piano terra di ambienti in successione, da rue Mazarine fino all'ufficio sul retro, organizzato attorno al patio.</p>
+   <ul class="list heights" style="columns:1">
+    <li><b>3,70 m</b> di altezza nella sala lato strada.</li>
+    <li><b>2,58 m</b> nella grande sala espositiva.</li>
+    <li><b>2,05 m</b> nell'ufficio sul retro, lato giardino.</li>
+    <li>Una scala in pietra conduce al <b>seminterrato a volta</b> di circa 48 m².</li>
+   </ul>
+  </div>
+  <figure>
+   <button type="button" class="planbtn" data-photo="plan" aria-label="Ingrandisci la pianta"><img class="planimg" src="../images/plan.jpg" alt="Pianta del piano terra con misure e altezze dei soffitti" loading="lazy"></button>
+   <figcaption>Pianta del piano terra. Cliccate per ingrandire.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="band" id="soussol">
+ <div class="wrap split rev">
+  <figure>
+   <img src="../images/cave-voutee.jpg" alt="Cantina a volta in pietra con pilastro centrale" loading="lazy">
+   <figcaption>Il seminterrato a volta, circa 48 m².</figcaption>
+  </figure>
+  <div>
+   <h2>Un seminterrato a volta</h2>
+   <p class="lead">Sotto la galleria, una cantina a volta con muri in pietra, accessibile da un'antica scala.</p>
+   <p>Può essere utilizzata come magazzino e deposito durante il vostro evento, secondo le esigenze.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band stone" id="jardin">
+ <div class="wrap split rev">
+  <figure>
+   <img src="../images/jardin-interieur.jpg" alt="Giardino interno verdeggiante con graticcio verde, tavolo e sedie" loading="lazy">
+   <figcaption>Il giardino interno privato di 17 m².</figcaption>
+  </figure>
+  <div>
+   <h2>Un'oasi di tranquillità</h2>
+   <p class="lead">Vera oasi di tranquillità nel cuore della Rive Gauche, il giardino interno aggiunge una dimensione in più al luogo e contribuisce a creare un'atmosfera intima ed esclusiva.</p>
+   <p>Le sue ampie vetrate inondano le sale di luce naturale, mentre l'ambiente con il camino d'epoca offre una cornice più riservata per ricevere gli ospiti.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="usages">
+ <div class="wrap">
+  <h2>Un luogo particolarmente adatto a</h2>
+  <ul class="uses">
+   <li>Pop-up store e negozi temporanei</li>
+   <li>Mostre temporanee e vernissage</li>
+   <li>Showroom di moda, gioielli e design</li>
+   <li>Presentazioni di nuove collezioni</li>
+   <li>Lanci di prodotti</li>
+   <li>Eventi durante la Paris Fashion Week</li>
+   <li>Vendite private e presentazioni alla stampa</li>
+   <li>Servizi fotografici e riprese video</li>
+  </ul>
+  <p class="lead">Un luogo di carattere, discreto e raffinato al tempo stesso, per marchi, creatori, artisti e professionisti che desiderano presentare il proprio universo in uno dei quartieri più emblematici di Parigi.</p>
+  <div class="terms">
+   <div><h3>Uso esclusivo</h3><p>Lo spazio può essere riservato in esclusiva per un giorno, più giorni o più settimane.</p></div>
+   <div><h3>Allestimento</h3><p>I periodi di preparazione, allestimento e smontaggio possono essere inclusi nell'affitto secondo le esigenze di ogni progetto.</p></div>
+   <div><h3>Tariffe e visite</h3><p>Tariffe su richiesta, in base al tipo e alla durata dell'evento. Visite su appuntamento.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Prenota una visita</h2>
+   <p>Contattateci per conoscere le disponibilità, ricevere un preventivo o visitare il luogo.</p>
+   <p>Espace Mazarine Variation<br>26 rue Mazarine, 75006 Parigi, Francia</p>
+  </div>
+  <div class="cta">
+   <a href="tel:+33689735229">+33 6 89 73 52 29 <small>Chiama</small></a>
+   <a href="mailto:dnb@sogedicom.com?subject=Espace%20Mazarine%20Variation%20%E2%80%93%20richiesta%20di%20visita">dnb@sogedicom.com <small>Scrivi</small></a>
+   <a href="https://wa.me/33689735229?text=Buongiorno%2C%20vorrei%20ricevere%20informazioni%20su%20Espace%20Mazarine%20Variation." target="_blank" rel="noopener">WhatsApp <small>Invia un messaggio</small></a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="mentions">
+ <div class="wrap">
+  <div>
+   <h3>Espace Mazarine Variation</h3>
+   <p>26 rue Mazarine, 75006 Parigi, Francia</p>
+   <p>Saint-Germain-des-Prés</p>
+  </div>
+  <div>
+   <h3>Note legali</h3>
+   <p><strong>Editore del sito:</strong> SV Interactive, 231 rue Saint-Honoré, 75001 Parigi, Francia. SIREN (n. d'impresa francese) 395 358 484.</p>
+   <p><strong>Contatti:</strong> +33 6 89 73 52 29 (telefono e WhatsApp), dnb@sogedicom.com · <a href="contact.html">pagina contatti</a></p>
+   <p><strong>Hosting:</strong> Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, Stati Uniti.</p>
+   <p><strong>Dati personali:</strong> questo sito non raccoglie alcun dato personale e non utilizza cookie.</p>
+   <p>Fotografie: tutti i diritti riservati. © <span id="yr">2026</span> SV Interactive.</p>
+  </div>
+ </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ingrandita">
+ <img id="lbimg" alt="">
+ <button type="button" class="x" id="lbx" aria-label="Chiudi">&#10005;</button>
+ <button type="button" class="p" id="lbp" aria-label="Foto precedente">&#8592;</button>
+ <button type="button" class="n" id="lbn" aria-label="Foto successiva">&#8594;</button>
+ <p id="lbcap"></p>
+</div>
+
+<script>
+{
+const photos=[
+ ["plaque-rue-mazarine","Rue Mazarine, Parigi, 6° arrondissement"],
+ ["salle-exposition","Vista dall'ingresso: due ambienti uniti, travi a vista"],
+ ["galerie-couloir","Il passaggio verso l'ufficio, lungo il giardino"],
+ ["salon-cheminee","L'ufficio con camino d'epoca"],
+ ["jardin-interieur","Il giardino interno privato e verdeggiante"],
+ ["jardin-verriere","Le ampie vetrate sul giardino"],
+ ["escalier-pierre","La scala in pietra verso il seminterrato"],
+ ["cave-voutee","Il seminterrato a volta, circa 48 m²"],
+ ["plan","Pianta con altezze dei soffitti"],
+ ["facade-enseigne","L'ingresso, direttamente su rue Mazarine"],
+ ["rue-mazarine-institut","Rue Mazarine e l'Institut de France"]
+];
+const track=document.getElementById('track');
+track.innerHTML=photos.map((p,i)=>`<button type="button" data-i="${i}"><img src="../images/${p[0]}-s.jpg" alt="${p[1]}" loading="lazy"><span>${p[1]}</span></button>`).join('');
+const items=[...track.children];
+const step=d=>{const w=items[0].getBoundingClientRect().width+18;track.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);
+document.getElementById('next').onclick=()=>step(1);
+track.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}if(e.key==='ArrowRight'){e.preventDefault();step(1)}});
+const lb=document.getElementById('lb'),img=document.getElementById('lbimg'),cap=document.getElementById('lbcap');
+let cur=0,last=null;
+const show=i=>{cur=(i+photos.length)%photos.length;img.src=`../images/${photos[cur][0]}.jpg`;img.alt=photos[cur][1];cap.textContent=photos[cur][1]};
+const open=i=>{last=document.activeElement;show(i);lb.classList.add('on');document.getElementById('lbx').focus()};
+const close=()=>{lb.classList.remove('on');if(last)last.focus()};
+items.forEach(b=>b.onclick=()=>open(+b.dataset.i));
+document.querySelectorAll('[data-photo]').forEach(b=>b.onclick=()=>open(photos.findIndex(p=>p[0]===b.dataset.photo)));
+document.getElementById('lbx').onclick=close;
+document.getElementById('lbp').onclick=()=>show(cur-1);
+document.getElementById('lbn').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
+document.getElementById('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>

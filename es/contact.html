@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contacto – Espace Mazarine Variation</title>
+<meta name="description" content="Contacte con Espace Mazarine Variation, 26 rue Mazarine, París, distrito 6, por correo electrónico, teléfono o WhatsApp para concertar una visita o solicitar un presupuesto.">
+<meta property="og:title" content="Espace Mazarine Variation – Galería, pop-up store y showroom en Saint-Germain-des-Prés">
+<meta property="og:description" content="74 m² en planta baja y jardín interior de 17 m² en el 26 de la rue Mazarine, París, distrito 6. Alquiler para pop-up stores, inauguraciones y showrooms.">
+<meta property="og:image" content="../images/salle-exposition.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: joyful, sunny, welcoming, still refined: an invitation to a vernissage.
+   IDEA: the site behaves like a colourful exhibition poster: big photographs, bold colour fields.
+   PICTURE: the space's own photographs, full width at the top, then a sliding gallery.
+   COLOUR and TYPE: the turquoise of the painting in the gallery, sunny yellow, coral; warm white. Playfair Display + Jost.
+   LAYOUT: full-bleed photo with the name, then alternating text and image bands, gallery, uses, contact, legal notice. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fffaf2,#10201f);--stone:light-dark(#dff5f1,#16302e);--ink:light-dark(#14302e,#f4efe6);
+--mute:light-dark(#4a6461,#b5cbc7);--line:light-dark(#bfe3dc,#2b4b48);--acc:light-dark(#0f9a8f,#4fd8cb);
+--sun:#ffc83d;--coral:#ff6f5b;--turq:#12a89c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.7 Jost,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);margin-bottom:.6em}
+h3{font-size:24px}
+p{margin:0 0 1em;max-width:66ch}
+.band{padding:clamp(56px,8vw,120px) max(6vw,20px)}
+.wrap{max-width:1200px;margin:0 auto}
+.stone{background:var(--stone)}
+.lead{font-family:"Playfair Display",Georgia,serif;font-size:clamp(22px,2.4vw,28px);line-height:1.4;font-weight:400}
+.small{font-size:14px;color:var(--mute)}
+/* navigation */
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;
+padding:14px max(6vw,20px);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .brand{font-family:"Playfair Display",Georgia,serif;font-size:21px;text-decoration:none;white-space:nowrap}
+nav ul{display:flex;flex-wrap:wrap;gap:4px 26px;list-style:none;margin:0;padding:0;font-size:15px}
+nav ul a{text-decoration:none;color:var(--mute);padding:8px 0;display:inline-block}
+nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
+/* hero */
+.hero{position:relative;height:min(92vh,860px);min-height:520px;margin-top:0;color:#fff;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:settle 2.4s ease-out both}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 40%,rgba(0,0,0,.55))}
+.hero .txt{position:absolute;z-index:1;left:max(6vw,20px);right:max(6vw,20px);bottom:clamp(36px,7vw,84px)}
+.hero h1{font-size:clamp(46px,8vw,104px);line-height:1}
+.hero p{font-size:clamp(17px,1.6vw,20px);margin:.8em 0 0;max-width:40ch}
+@keyframes settle{from{transform:scale(1.06)}to{transform:none}}
+/* intro */
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.split.rev{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.split figure{margin:0}
+.split img{width:100%;aspect-ratio:3/4;object-fit:cover}
+figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 0 clamp(40px,5vw,64px)}
+.figs div{padding:26px 18px 22px;border-left:1px solid var(--line)}
+.figs div:first-child{border-left:0;padding-left:0}
+.figs b{display:block;font:400 clamp(40px,4.6vw,58px)/1 "Playfair Display",Georgia,serif;color:var(--acc);white-space:nowrap}
+.figs span{font-size:15px;color:var(--mute)}
+.list{list-style:none;margin:0;padding:0;columns:2;column-gap:clamp(32px,5vw,72px)}
+.list li{break-inside:avoid;padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:26px;width:12px;height:1px;background:var(--acc)}
+/* gallery */
+.gal-head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.gal-head h2{margin:0}
+.arrows{display:flex;gap:10px}
+.arrows button,.lb button{width:48px;height:48px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer;border-radius:50%}
+.arrows button:hover,.arrows button:focus-visible{border-color:var(--ink)}
+.track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 max(6vw,20px) 18px;scrollbar-width:thin}
+.track button{flex:0 0 auto;scroll-snap-align:start;border:0;padding:0;background:none;cursor:zoom-in;color:inherit;text-align:left;font:inherit}
+.track img{height:clamp(300px,52vh,520px);width:auto;max-width:none}
+.track span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+/* uses */
+.uses{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--line)}
+.uses li{list-style:none;padding:22px 20px 22px 0;border-bottom:1px solid var(--line);font-family:"Playfair Display",Georgia,serif;font-size:22px;line-height:1.25}
+.uses{padding:0;margin:0 0 48px}
+/* location */
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}
+.terms h3{margin-bottom:.4em;color:var(--acc)}
+/* contact */
+.contact{background:var(--acc);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:end}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.86)}
+.cta{display:grid;gap:14px}
+.cta a{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 0;border-bottom:1px solid rgba(255,255,255,.35);text-decoration:none;font-family:"Playfair Display",Georgia,serif;font-size:clamp(24px,3vw,34px);color:#fff;overflow-wrap:anywhere}
+.cta a small{font:400 14px Jost,sans-serif;opacity:.75;white-space:nowrap}
+.cta a:hover{border-color:#fff}
+/* footer */
+footer{padding:48px max(6vw,20px);font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px}
+footer h3{font-size:22px;color:var(--ink);margin-bottom:12px}
+footer p{max-width:none;margin-bottom:.6em}
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(15,15,14,.94);display:none;align-items:center;justify-content:center;padding:56px 64px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:100%;object-fit:contain}
+.lb button{position:absolute;background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.lb .x{top:16px;right:16px}.lb .p{left:12px;top:50%;margin-top:-24px}.lb .n{right:12px;top:50%;margin-top:-24px}
+.lb p{position:absolute;bottom:14px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0;max-width:none}
+@media(max-width:900px){
+ .figs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .figs div:nth-child(3){border-left:0;padding-left:0}
+ .figs div:nth-child(n+3){border-top:1px solid var(--line)}
+ .uses{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .terms{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:700px){
+ nav ul{display:none}
+ .split,.split.rev,.contact .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}
+ .split.rev figure{order:-1}
+ .list{columns:1}
+ .lb{padding:56px 8px}
+ .lb .p,.lb .n{top:auto;bottom:44px}
+}
+
+/* joyful accents */
+nav .brand{color:var(--acc);font-weight:600}
+.hero::after{background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(10,60,56,.6))}
+.hero h1{text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero .tag{display:inline-block;background:var(--sun);color:#14302e;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px;margin-bottom:18px}
+.hero .btn{display:inline-block;margin-top:24px;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;padding:14px 26px;border-radius:999px;box-shadow:0 6px 20px rgba(255,111,91,.4)}
+.hero .btn:hover{background:#ff5a43}
+h2{color:var(--acc)}
+.stone h2{color:var(--ink)}
+.figs{border:0;gap:14px}
+.figs div,.figs div:first-child{border:0;padding:24px 20px;border-radius:18px;background:var(--bg)}
+.figs div:nth-child(1){background:var(--turq)}.figs div:nth-child(2){background:var(--sun)}
+.figs div:nth-child(3){background:var(--coral)}.figs div:nth-child(4){background:#14302e}
+.figs div b,.figs div span{color:#fff}.figs div:nth-child(2) b,.figs div:nth-child(2) span{color:#14302e}
+.list li::before{width:10px;height:10px;border-radius:50%;top:22px;background:var(--coral)}
+.list li:nth-child(3n+2)::before{background:var(--sun)}.list li:nth-child(3n)::before{background:var(--turq)}
+.uses{border:0;gap:12px}
+.uses li{border:0;border-radius:16px;padding:22px;color:#14302e;font-size:21px}
+.uses li:nth-child(4n+1){background:#d4f3ee}.uses li:nth-child(4n+2){background:#ffefc2}
+.uses li:nth-child(4n+3){background:#ffdcd5}.uses li:nth-child(4n){background:#e2ecff}
+.terms>div{border-top:4px solid var(--sun);padding-top:16px}.terms>div:nth-child(2){border-color:var(--coral)}.terms>div:nth-child(3){border-color:var(--turq)}
+.terms h3{color:var(--ink)}
+.contact{background:linear-gradient(135deg,#12a89c,#0c8a80)}
+.cta a{background:rgba(255,255,255,.12);border:0;border-radius:16px;padding:18px 22px}
+.cta a:hover{background:var(--sun);color:#14302e}
+.cta a:first-child{background:var(--coral)}.cta a:first-child:hover{background:#ff5a43;color:#fff}
+.arrows button{background:var(--sun);border-color:var(--sun);color:#14302e}
+.track img{border-radius:14px}
+.split img{border-radius:20px;box-shadow:16px 16px 0 var(--sun)}
+.split.rev img{box-shadow:-16px 16px 0 var(--coral)}
+footer{background:#14302e;color:#b5cbc7;border:0}
+footer h3{color:#fff}
+@media(max-width:900px){.figs div:nth-child(n+3){border-top:0}.figs div:nth-child(3){padding-left:20px}}
+@media(max-width:700px){.uses{grid-template-columns:minmax(0,1fr)}.split img,.split.rev img{box-shadow:10px 10px 0 var(--sun)}}
+.planbtn{display:block;width:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.split img.planimg{object-fit:contain;background:#fff;box-shadow:16px 16px 0 var(--turq)}
+.heights b{font-weight:500;color:var(--acc)}
+.mcontact{display:none}
+@media(max-width:700px){nav .mcontact{display:inline-block;background:var(--coral);color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:8px 16px;border-radius:999px}}
+@media(prefers-reduced-motion:reduce){.hero img{animation:none}html{scroll-behavior:auto}}
+
+/* contact page */
+.chero{position:relative;height:min(52vh,460px);min-height:320px;color:#fff;overflow:hidden}
+.chero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 70%}
+.chero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,60,56,.15),rgba(10,60,56,.8))}
+.chero .txt{position:absolute;z-index:1;left:max(6vw,20px);right:max(6vw,20px);bottom:clamp(28px,5vw,56px)}
+.chero h1{font-size:clamp(44px,7vw,88px);line-height:1;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.chero p{margin:.6em 0 0;font-size:clamp(17px,1.6vw,20px)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:36px 0 48px}
+.card{display:flex;flex-direction:column;gap:10px;padding:28px 26px;border-radius:20px;text-decoration:none;color:#fff;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card .ic{width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center}
+.card .ic svg{width:26px;height:26px;fill:#fff}
+.card small{font-size:14px;opacity:.85;text-transform:uppercase;letter-spacing:.08em}
+.card strong{font:500 clamp(21px,2.2vw,27px)/1.2 "Playfair Display",Georgia,serif;overflow-wrap:anywhere}
+.card span{font-size:15px;opacity:.9}
+.c-mail{background:var(--turq)}.c-tel{background:var(--coral)}.c-wa{background:#1fa855}
+.addr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
+.addr .btn2{display:inline-block;margin-top:8px;background:var(--sun);color:#14302e;text-decoration:none;font-weight:500;padding:12px 22px;border-radius:999px}
+@media(max-width:900px){.cards,.addr{grid-template-columns:minmax(0,1fr)}}
+/* choix de la langue */
+.langs{display:flex;gap:2px;font-size:14px;white-space:nowrap}
+.langs a{text-decoration:none;color:var(--mute);padding:6px 9px;border-radius:999px}
+.langs a:hover,.langs a:focus-visible{color:var(--ink)}
+.langs a[aria-current]{background:var(--sun);color:#14302e;font-weight:500}
+@media(max-width:1180px) and (min-width:701px){nav{flex-wrap:wrap;gap:0 16px;padding-block:10px}nav ul{order:3;width:100%}html{scroll-padding-top:104px}}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:6px 12px;padding-block:10px}.langs{order:3;width:100%;margin-left:-9px}.langs a{padding:7px 13px}html{scroll-padding-top:104px}}
+@media(max-width:400px){nav{column-gap:8px}nav .brand{font-size:17px}nav .mcontact{padding:7px 12px;font-size:14px}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Navegación principal">
+ <a class="brand" href="index.html">Espace Mazarine Variation</a>
+ <ul>
+  <li><a href="index.html#lieu">El lugar</a></li>
+  <li><a href="index.html#espace">El espacio</a></li>
+  <li><a href="index.html#galerie">Galería</a></li>
+  <li><a href="index.html#plan">Plano</a></li>
+  <li><a href="index.html#usages">Usos</a></li>
+  <li><a href="contact.html" aria-current="page" style="color:var(--ink)">Contacto</a></li>
+ </ul>
+ <div class="langs" role="group" aria-label="Elegir idioma">
+  <a href="../contact.html" hreflang="fr" lang="fr" title="Français" aria-label="Français">FR</a>
+  <a href="../en/contact.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a href="contact.html" hreflang="es" lang="es" title="Español" aria-label="Español" aria-current="true">ES</a>
+  <a href="../it/contact.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a>
+ </div>
+ <a class="mcontact" href="contact.html">Contacto</a>
+</nav>
+
+<header class="chero">
+ <img src="../images/plaque-rue-mazarine.jpg" alt="Placa de la rue Mazarine, París, distrito 6, bajo un farol encendido">
+ <div class="txt">
+  <h1>Contacto</h1>
+  <p>Disponibilidad, tarifas, visitas: escríbanos o llámenos.</p>
+ </div>
+</header>
+
+<main>
+<section class="band">
+ <div class="wrap">
+  <h2>Cómo contactarnos</h2>
+  <p class="lead">Elija el medio que prefiera. Le responderemos rápidamente.</p>
+  <div class="cards">
+   <a class="card c-mail" href="mailto:dnb@sogedicom.com?subject=Espace%20Mazarine%20Variation%20%E2%80%93%20solicitud%20de%20informaci%C3%B3n">
+    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.4V17h16V7.4l-8 5.3-8-5.3zM5.1 7 12 11.6 18.9 7H5.1z"/></svg></div>
+    <small>Correo electrónico</small><strong>dnb@sogedicom.com</strong><span>Escribir un correo</span>
+   </a>
+   <a class="card c-tel" href="tel:+33689735229">
+    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1l-2.2 2.2z"/></svg></div>
+    <small>Teléfono</small><strong>+33 6 89 73 52 29</strong><span>Llamar</span>
+   </a>
+   <a class="card c-wa" href="https://wa.me/33689735229?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20Espace%20Mazarine%20Variation." target="_blank" rel="noopener">
+    <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.15l-.3-.18-3 .78.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.55.12-.16.25-.63.8-.78.96-.14.16-.29.18-.53.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.33.08-.16.04-.3-.02-.42-.06-.12-.55-1.33-.76-1.82-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.65.3 2.7 2.7 0 0 0-.85 2.02c0 1.19.87 2.34.99 2.5.12.16 1.7 2.6 4.13 3.65 1.54.66 2.14.72 2.91.6.47-.07 1.46-.6 1.66-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28z"/></svg></div>
+    <small>WhatsApp</small><strong>+33 6 89 73 52 29</strong><span>Enviar un mensaje de WhatsApp</span>
+   </a>
+  </div>
+ </div>
+</section>
+
+<section class="band stone">
+ <div class="wrap addr">
+  <div>
+   <h2>Dirección</h2>
+   <p class="lead">Espace Mazarine Variation<br>26 rue Mazarine<br>75006 París, Francia</p>
+   <p>En el corazón de Saint-Germain-des-Prés, a pocos pasos del Institut de France y de la rue de Seine. Visitas con cita previa.</p>
+   <a class="btn2" href="https://www.google.com/maps/search/?api=1&query=26+rue+Mazarine+75006+Paris" target="_blank" rel="noopener">Ver en el mapa</a>
+  </div>
+  <div>
+   <h2>Para preparar su solicitud</h2>
+   <ul class="list" style="columns:1">
+    <li>El tipo de evento (pop-up, exposición, showroom…).</li>
+    <li>Las fechas deseadas, incluidos montaje y desmontaje.</li>
+    <li>El número de personas previstas.</li>
+   </ul>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer id="mentions">
+ <div class="wrap">
+  <div>
+   <h3>Espace Mazarine Variation</h3>
+   <p>26 rue Mazarine, 75006 París, Francia</p>
+   <p>Saint-Germain-des-Prés</p>
+  </div>
+  <div>
+   <h3>Aviso legal</h3>
+   <p><strong>Editor del sitio:</strong> SV Interactive, 231 rue Saint-Honoré, 75001 París, Francia. SIREN (n.º de empresa francés) 395 358 484.</p>
+   <p><strong>Contacto:</strong> +33 6 89 73 52 29 (teléfono y WhatsApp), dnb@sogedicom.com · <a href="contact.html">página de contacto</a></p>
+   <p><strong>Alojamiento web:</strong> Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, Estados Unidos.</p>
+   <p><strong>Datos personales:</strong> este sitio no recopila ningún dato personal y no utiliza cookies.</p>
+   <p>Fotografías: todos los derechos reservados. © <span id="yr">2026</span> SV Interactive.</p>
+  </div>
+ </div>
+</footer>
+
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+</body>
+</html>

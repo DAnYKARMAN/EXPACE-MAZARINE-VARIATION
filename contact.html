@@ -182,6 +182,14 @@ footer h3{color:#fff}
 .addr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:start}
 .addr .btn2{display:inline-block;margin-top:8px;background:var(--sun);color:#14302e;text-decoration:none;font-weight:500;padding:12px 22px;border-radius:999px}
 @media(max-width:900px){.cards,.addr{grid-template-columns:minmax(0,1fr)}}
+/* choix de la langue */
+.langs{display:flex;gap:2px;font-size:14px;white-space:nowrap}
+.langs a{text-decoration:none;color:var(--mute);padding:6px 9px;border-radius:999px}
+.langs a:hover,.langs a:focus-visible{color:var(--ink)}
+.langs a[aria-current]{background:var(--sun);color:#14302e;font-weight:500}
+@media(max-width:1180px) and (min-width:701px){nav{flex-wrap:wrap;gap:0 16px;padding-block:10px}nav ul{order:3;width:100%}html{scroll-padding-top:104px}}
+@media(max-width:700px){nav{flex-wrap:wrap;gap:6px 12px;padding-block:10px}.langs{order:3;width:100%;margin-left:-9px}.langs a{padding:7px 13px}html{scroll-padding-top:104px}}
+@media(max-width:400px){nav{column-gap:8px}nav .brand{font-size:17px}nav .mcontact{padding:7px 12px;font-size:14px}}
 </style>
 </head>
 <body>
@@ -196,6 +204,12 @@ footer h3{color:#fff}
   <li><a href="index.html#usages">Usages</a></li>
   <li><a href="contact.html" aria-current="page" style="color:var(--ink)">Contact</a></li>
  </ul>
+ <div class="langs" role="group" aria-label="Choisir la langue">
+  <a href="contact.html" hreflang="fr" lang="fr" title="Français" aria-label="Français" aria-current="true">FR</a>
+  <a href="en/contact.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a href="es/contact.html" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a>
+  <a href="it/contact.html" hreflang="it" lang="it" title="Italiano" aria-label="Italiano">IT</a>
+ </div>
  <a class="mcontact" href="contact.html">Contact</a>
 </nav>
 
